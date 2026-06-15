@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planner — Força Diária</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="page-banner">
+    <div class="brand">FORÇA <span>DIÁRIA</span></div>
+    <div class="breadcrumb"><a href="index.html">Início</a> / Planner</div>
+  </header>
+
+  <nav class="main-nav">
+    <a href="index.html">Início</a>
+    <a href="treino-a.html">Treino A</a>
+    <a href="treino-b.html">Treino B</a>
+    <a href="treino-c.html">Treino C</a>
+    <a href="planner.html">Planner</a>
+  </nav>
+
+  <main>
+    <h1 class="section-title">Planner</h1>
+    <p class="section-sub">
+      Acompanhe seus dias de acesso ao sistema, o total de exercícios concluídos
+      e a organização da sua semana de treino.
+    </p>
+
+    <div class="planner-stats">
+      <div class="stat-card">
+        <div class="value" data-stat="dias-treino">0</div>
+        <div class="label">Dias de acesso registrados</div>
+      </div>
+      <div class="stat-card">
+        <div class="value" data-stat="exercicios-feitos">0</div>
+        <div class="label">Exercícios concluídos (total)</div>
+      </div>
+    </div>
+
+    <section class="calendar">
+      <div class="calendar-header">
+        <button data-cal="anterior" aria-label="Mês anterior">&larr;</button>
+        <span class="titulo-mes">—</span>
+        <button data-cal="proximo" aria-label="Próximo mês">&rarr;</button>
+      </div>
+      <div class="calendar-grid"></div>
+    </section>
+
+    <h2 class="section-title">Plano semanal</h2>
+    <p class="section-sub">Sua distribuição de treinos ao longo da semana.</p>
+
+    <table class="weekly-table">
+      <thead>
+        <tr>
+          <th>Dia da semana</th>
+          <th>Tipo de treino</th>
+          <th>Objetivo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Segunda-feira</td>
+          <td>Treino A</td>
+          <td>Peito, costas e ombros — força e hipertrofia</td>
+        </tr>
+        <tr>
+          <td>Terça-feira</td>
+          <td>Treino B</td>
+          <td>Pernas e glúteos — força e volume</td>
+        </tr>
+        <tr>
+          <td>Quarta-feira</td>
+          <td>Treino C</td>
+          <td>Cardio — resistência cardiovascular</td>
+        </tr>
+        <tr>
+          <td>Quinta-feira</td>
+          <td>Treino A</td>
+          <td>Braços e core — técnica e controle</td>
+        </tr>
+        <tr>
+          <td>Sexta-feira</td>
+          <td>Treino B</td>
+          <td>Pernas e posteriores — hipertrofia</td>
+        </tr>
+        <tr>
+          <td>Sábado</td>
+          <td>Treino C</td>
+          <td>Cardio leve — recuperação ativa</td>
+        </tr>
+        <tr>
+          <td>Domingo</td>
+          <td>Descanso</td>
+          <td>Mobilidade e alongamento</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <footer>
+    <p>Força Diária — sua rotina, seu ritmo.</p>
+    <a href="index.html">Voltar para a página principal</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
